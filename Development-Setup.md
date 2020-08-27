@@ -49,4 +49,11 @@ index 25f33858d7..42b24c0312 100644
  
  presto.version=testversion
  node-scheduler.include-coordinator=true
+diff --git a/presto-main/etc/catalog/tiledb.properties b/presto-main/etc/catalog/tiledb.properties
+new file mode 100644
+index 0000000000..7d4e77bddb
+--- /dev/null
++++ b/presto-main/etc/catalog/tiledb.properties
+@@ -0,0 +1 @@
++connector.name=tiledb
 ```
